@@ -7,8 +7,7 @@ jobs:
       image: devkitpro/devkitppc:latest
     steps:
       - name: Generate and Build MoonChat v4
-        run: |
-          source /etc/profile.d/devkit-env.sh
+        run:
           mkdir -p src build
           cat << 'EOF' > src/main.cpp
           #include <whb/proc.h>
